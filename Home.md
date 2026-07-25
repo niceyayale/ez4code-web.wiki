@@ -16,7 +16,19 @@ Online programming tools and code learning platform for developers
 
 ## Technical Articles
 
-*Articles coming soon! We publish new technical content regularly.*
+### [Top 10 Essential Developer Tools Every Programmer Should Know in 2026](https://github.com/niceyayale/ez4code-web/wiki/top-10-essential-developer-tools-every-programmer-should-kno)
+
+2026-07-25 | Discover the most powerful developer tools that boost productivity in 2026, from code editors to security scanners and documentation aggregators.
+
+[Read full article →](https://niceyayale.github.io/ez4code-web/blog/top-10-essential-developer-tools-every-programmer-should-kno.html)
+
+---
+
+### [Sorting Dictionaries and Chaining Array Methods: Practical Python and JavaScript Patterns](https://github.com/niceyayale/ez4code-web/wiki/sorting-dictionaries-and-chaining-array-methods-practical-py)
+
+2026-07-25 | A deep comparison of dictionary sorting in Python and array method chaining in JavaScript, with real-world examples every developer encounters.
+
+[Read full article →](https://niceyayale.github.io/ez4code-web/blog/sorting-dictionaries-and-chaining-array-methods-practical-py.html)
 
 ## Links
 
