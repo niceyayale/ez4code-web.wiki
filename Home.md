@@ -16,11 +16,17 @@ Online programming tools and code learning platform for developers
 
 ## Guides & References
 
-- **[Ez4Code - Programming Tools Platform FAQ](FAQ)** — This FAQ addresses common user questions about Ez4Code, a browser-first platform for developer utility tools. 
-- **[Ez4Code - Programming Tools Platform — Glossary](Glossary)** — This glossary defines key terms used across the Ez4Code - Programming Tools Platform (编程工具). It covers common 
-- **[Ez4Code - Programming Tools Platform — Tools & Use Cases](Tools)** — This page describes the categories of tools available on [编程工具](https://ez4code.example.com) and the situation
+*Coming soon.*
 
 ## Technical Articles
+
+### [在线代码编辑器怎么选：7 款主流工具横向对比与场景建议](https://github.com/niceyayale/ez4code-web/wiki/在线代码编辑器怎么选-7-款主流工具横向对比与场景建议)
+
+2026-11-10 | 
+
+[Read full article →](https://niceyayale.github.io/ez4code-web/blog/在线代码编辑器怎么选-7-款主流工具横向对比与场景建议.html)
+
+---
 
 ### [A Practical Guide to Choosing and Using an Online Code Editor for Daily Development Workflows](https://github.com/niceyayale/ez4code-web/wiki/a-practical-guide-to-choosing-and-using-an-online-code-edito)
 
