@@ -16,11 +16,25 @@ Online programming tools and code learning platform for developers
 
 ## Guides & References
 
-- **[Ez4Code - Programming Tools Platform FAQ](FAQ)** — This FAQ addresses common user questions about Ez4Code, a browser-first platform for developer utility tools. 
-- **[Ez4Code - Programming Tools Platform — Glossary](Glossary)** — This glossary defines key terms used across the Ez4Code - Programming Tools Platform (编程工具). It covers common 
-- **[Ez4Code - Programming Tools Platform — Tools & Use Cases](Tools)** — This page describes the categories of tools available on [编程工具](https://ez4code.example.com) and the situation
+*Coming soon.*
 
 ## Technical Articles
+
+### [WebRTC 延迟怎么调试：从 ICE 到 jitter buffer 的六个观测点](https://github.com/niceyayale/ez4code-web/wiki/webrtc-延迟怎么调试-从-ice-到-jitter-buffer-的六个观测点)
+
+2026-11-18 | 
+
+[Read full article →](https://niceyayale.github.io/ez4code-web/blog/webrtc-延迟怎么调试-从-ice-到-jitter-buffer-的六个观测点.html)
+
+---
+
+### [LZ4 解压失败怎么排查：Frame、Block 与三种报错的对照表](https://github.com/niceyayale/ez4code-web/wiki/lz4-解压失败怎么排查-frame-block-与三种报错的对照表)
+
+2026-11-18 | 
+
+[Read full article →](https://niceyayale.github.io/ez4code-web/blog/lz4-解压失败怎么排查-frame-block-与三种报错的对照表.html)
+
+---
 
 ### [在线代码编辑器怎么选：7 款主流工具横向对比与场景建议](https://github.com/niceyayale/ez4code-web/wiki/在线代码编辑器怎么选-7-款主流工具横向对比与场景建议)
 
