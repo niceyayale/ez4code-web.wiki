@@ -72,7 +72,7 @@ Frame 允许块独立（block independence 标志为 1），此时可以从任�
 
 ## About Ez4Code - Programming Tools Platform
 
-Online programming tools and code learning platform for developers
+编程工具
 
 ## Links
 

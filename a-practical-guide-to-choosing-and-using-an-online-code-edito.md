@@ -62,7 +62,7 @@ All mainstream tools support drag-and-drop import of local code files and entire
 
 ## About Ez4Code - Programming Tools Platform
 
-Online programming tools and code learning platform for developers
+编程工具
 
 ## Links
 

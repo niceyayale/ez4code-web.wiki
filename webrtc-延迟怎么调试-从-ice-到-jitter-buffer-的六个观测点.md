@@ -103,7 +103,7 @@ sudo tc qdisc del dev lo root
 
 ## About Ez4Code - Programming Tools Platform
 
-Online programming tools and code learning platform for developers
+编程工具
 
 ## Links
 
